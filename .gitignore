@@ -1,0 +1,13 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / note-taking app metadata
+.ztr-directory
+~$*.docx
+~$*.xlsx
+
+# Temp files
+*.tmp
+*.bak

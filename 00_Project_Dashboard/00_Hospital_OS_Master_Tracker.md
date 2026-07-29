@@ -29,8 +29,8 @@ kanban-plugin: board
 ## Phase 1 Discovery Files
 
 - [x] Step 1.1 — Define the Design Challenge
-- [ ] Step 1.2 — Study the Indian Healthcare Landscape
-- [ ] Step 1.3 — Understand Hospital Operations
+- [x] Step 1.2 — Study the Indian Healthcare Landscape
+- [x] Step 1.3 — Understand Hospital Operations
 - [ ] Step 1.4 — Understand Existing Solutions
 - [ ] Step 1.5 — Identify Stakeholders
 - [ ] Step 1.6 — Collect Problems
